@@ -5,7 +5,7 @@ commonSmlBuildSettings
 organization := "com.softwaremill.xxx"
 scalaVersion := "3.9.0"
 
-val scalaTest = "org.scalatest" %% "scalatest" % "3.2.19" % Test
+val scalaTest = "org.scalatest" %% "scalatest" % "3.2.20" % Test
 
 lazy val rootProject = (project in file("."))
   .settings(publishArtifact := false, name := "root")
